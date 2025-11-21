@@ -1,0 +1,15 @@
+ECHO가 설정되어 있습니다.
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Uu]ser[Ss]ettings/
+MemoryCaptures/
+Logs/
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.user
+*.userprefs
